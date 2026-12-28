@@ -25,3 +25,8 @@ Hardware virtualisation allows compatible software to create and run virtual mac
 
 ## Next Task
 Install Oracle VirtualBox.
+## Evidence
+
+### Hardware Virtualisation Enabled
+
+![Virtualisation enabled](task%20manager.png)
